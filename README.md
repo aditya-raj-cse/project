@@ -1,0 +1,2 @@
+# project
+Major project core
